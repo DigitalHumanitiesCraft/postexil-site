@@ -1,0 +1,54 @@
+{
+ "name_id": 601,
+ "slug": "goehlsdorf-elisabeth",
+ "name": {
+  "vor": "Elisabeth",
+  "nach": "Göhlsdorf"
+ },
+ "geb": {
+  "jahr": null,
+  "ort": null,
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": null,
+  "ort": null,
+  "land": "BRD"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1935,
+   "ort": "Reykjavík",
+   "land": "Island",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1950,
+   "ort": "Berlin",
+   "land": "DDR",
+   "rolle": "Remigration"
+  },
+  {
+   "jahr": null,
+   "ort": "Ravensburg",
+   "land": "BRD",
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Dänisch",
+   "Isländisch",
+   "Französisch",
+   "Schwedisch"
+  ]
+ },
+ "qid": "Q95747626",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q95747626"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "name_id": 599,
+ "slug": "gottlieb-hinko",
+ "name": {
+  "vor": "Hinko",
+  "nach": "Gottlieb"
+ },
+ "geb": {
+  "jahr": 1886,
+  "ort": "Đurđevac",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1948,
+  "ort": "Tel Aviv",
+  "land": "Israel"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1942,
+   "ort": "Porto Ré",
+   "land": null,
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1944,
+   "ort": null,
+   "land": "Italien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1945,
+   "ort": null,
+   "land": "Palästina",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Serbokroatisch",
+   "Kroatisch"
+  ],
+  "a": [
+   "Serbokroatisch",
+   "Kroatisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q18035562",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q18035562"
+ }
+}

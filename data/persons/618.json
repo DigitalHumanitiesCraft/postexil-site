@@ -1,0 +1,53 @@
+{
+ "name_id": 618,
+ "slug": "reichenbach-maria",
+ "name": {
+  "vor": "Maria",
+  "nach": "Reichenbach"
+ },
+ "geb": {
+  "jahr": null,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": null,
+  "ort": "Los Angeles",
+  "land": "USA"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Italien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": "Istanbul",
+   "land": "Türkei",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1939,
+   "ort": "Los Angeles",
+   "land": "USA",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Deutsch",
+   "Englisch"
+  ]
+ },
+ "qid": "Q94735450",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q94735450"
+ }
+}

@@ -7,13 +7,13 @@
  },
  "geb": {
   "jahr": null,
-  "ort": null,
-  "land": null
+  "ort": "Cottbus",
+  "land": "Deutsches Reich"
  },
  "tod": {
   "jahr": null,
-  "ort": null,
-  "land": null
+  "ort": "Moskau",
+  "land": "Russische Föderation"
  },
  "gold": false,
  "qid": "Q131864345",

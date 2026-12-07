@@ -1,0 +1,51 @@
+{
+ "name_id": 608,
+ "slug": "junghans-hans-martin",
+ "name": {
+  "vor": "Hans Martin",
+  "nach": "Junghans"
+ },
+ "geb": {
+  "jahr": 1903,
+  "ort": "Bismark (Kreis Lauenburg, Pommern)",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1992,
+  "ort": null,
+  "land": "Dänemark"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": null,
+   "ort": "Danzig",
+   "land": null,
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1938,
+   "ort": null,
+   "land": "Schweiz",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1939,
+   "ort": null,
+   "land": "Dänemark",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Dänisch"
+  ]
+ },
+ "qid": "Q93258438",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q93258438"
+ }
+}

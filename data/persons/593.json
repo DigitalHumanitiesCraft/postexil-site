@@ -1,0 +1,32 @@
+{
+ "name_id": 593,
+ "slug": "cohn-werner",
+ "name": {
+  "vor": "Werner",
+  "nach": "Cohn"
+ },
+ "geb": {
+  "jahr": 1905,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1960,
+  "ort": "Florenz",
+  "land": "Italien"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Italienisch"
+  ]
+ },
+ "qid": "Q18935222",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q18935222",
+  "wikipedia": "https://de.wikipedia.org/wiki/Werner_Cohn_(Kunsthistoriker)"
+ }
+}

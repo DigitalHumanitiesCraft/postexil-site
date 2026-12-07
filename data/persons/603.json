@@ -1,0 +1,33 @@
+{
+ "name_id": 603,
+ "slug": "hardekopf-ferdinand",
+ "name": {
+  "vor": "Ferdinand",
+  "nach": "Hardekopf"
+ },
+ "geb": {
+  "jahr": 1876,
+  "ort": "Varel",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1954,
+  "ort": "Zürich",
+  "land": "Schweiz"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Französisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q1405355",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1405355",
+  "wikipedia": "https://de.wikipedia.org/wiki/Ferdinand_Hardekopf"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name_id": 602,
+ "slug": "hamburger-maik",
+ "name": {
+  "vor": "Maik",
+  "nach": "Hamburger"
+ },
+ "geb": {
+  "jahr": 1931,
+  "ort": "Schanghai",
+  "land": "China"
+ },
+ "tod": {
+  "jahr": 2020,
+  "ort": "Berlin",
+  "land": "BRD"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q1885343",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1885343",
+  "wikipedia": "https://de.wikipedia.org/wiki/Maik_Hamburger"
+ }
+}

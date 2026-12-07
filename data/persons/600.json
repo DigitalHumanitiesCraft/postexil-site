@@ -1,0 +1,46 @@
+{
+ "name_id": 600,
+ "slug": "guetermann-erika",
+ "name": {
+  "vor": "Erika",
+  "nach": "Guetermann"
+ },
+ "geb": {
+  "jahr": 1895,
+  "ort": "Hamburg",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1988,
+  "ort": "Locarno",
+  "land": "Schweiz"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1938,
+   "ort": null,
+   "land": "USA",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1948,
+   "ort": "Hamburg",
+   "land": null,
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q23561730",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q23561730",
+  "wikipedia": "https://de.wikipedia.org/wiki/Erika_Guetermann"
+ }
+}

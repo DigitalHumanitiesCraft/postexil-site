@@ -1,0 +1,34 @@
+{
+ "name_id": 606,
+ "slug": "heym-stefan",
+ "name": {
+  "vor": "Stefan",
+  "nach": "Heym"
+ },
+ "geb": {
+  "jahr": 1913,
+  "ort": "Chemnitz",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2001,
+  "ort": "En Boqeq",
+  "land": "Israel"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Englisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q76534",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q76534",
+  "wikipedia": "https://de.wikipedia.org/wiki/Stefan_Heym"
+ }
+}

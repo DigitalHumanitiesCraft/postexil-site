@@ -1,0 +1,35 @@
+{
+ "name_id": 614,
+ "slug": "mann-klaus",
+ "name": {
+  "vor": "Klaus",
+  "nach": "Mann"
+ },
+ "geb": {
+  "jahr": 1906,
+  "ort": "München",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1949,
+  "ort": "Cannes",
+  "land": "Frankreich"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Englisch",
+   "Französisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q77087",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q77087",
+  "wikipedia": "https://de.wikipedia.org/wiki/Klaus_Mann"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name_id": 620,
+ "slug": "schapire-rosa",
+ "name": {
+  "vor": "Rosa",
+  "nach": "Schapire"
+ },
+ "geb": {
+  "jahr": 1874,
+  "ort": "Brody",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1954,
+  "ort": "London",
+  "land": "Großbritannien"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Polnisch",
+   "Französisch",
+   "Englisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q98215",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q98215",
+  "wikipedia": "https://de.wikipedia.org/wiki/Rosa_Schapire"
+ }
+}

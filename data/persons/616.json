@@ -1,0 +1,40 @@
+{
+ "name_id": 616,
+ "slug": "mittelmann-jacob",
+ "name": {
+  "vor": "Jacob",
+  "nach": "Mittelmann"
+ },
+ "geb": {
+  "jahr": 1909,
+  "ort": "Leipzig",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1975,
+  "ort": "Tel Aviv",
+  "land": "Israel"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1934,
+   "ort": null,
+   "land": "Palästina",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Arabisch",
+   "Jiddisch"
+  ]
+ },
+ "qid": "Q132917571",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q132917571"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "name_id": 598,
+ "slug": "gilbert-robert",
+ "name": {
+  "vor": "Robert",
+  "nach": "Gilbert"
+ },
+ "geb": {
+  "jahr": 1899,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1978,
+  "ort": "Minusio",
+  "land": "Schweiz"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1933,
+   "ort": "Wien",
+   "land": "Österreich",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1938,
+   "ort": "Paris",
+   "land": "Frankreich",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": "New York",
+   "land": "USA",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q214732",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q214732",
+  "wikipedia": "https://de.wikipedia.org/wiki/Robert_Gilbert"
+ }
+}

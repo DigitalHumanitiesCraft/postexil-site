@@ -1,0 +1,34 @@
+{
+ "name_id": 628,
+ "slug": "uhlschmid-helen",
+ "name": {
+  "vor": "Helen",
+  "nach": "Uhlschmid"
+ },
+ "geb": {
+  "jahr": 1903,
+  "ort": "Hagrain (Tegernsee)",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1991,
+  "ort": "Zürich",
+  "land": "Schweiz"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Dänisch",
+   "Norwegisch",
+   "Schwedisch"
+  ]
+ },
+ "qid": "Q19285290",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q19285290",
+  "wikipedia": "https://de.wikipedia.org/wiki/Helen_Uhlschmid"
+ }
+}

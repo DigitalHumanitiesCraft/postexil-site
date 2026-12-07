@@ -1,0 +1,41 @@
+{
+ "name_id": 595,
+ "slug": "eckstein-percy",
+ "name": {
+  "vor": "Percy",
+  "nach": "Eckstein"
+ },
+ "geb": {
+  "jahr": 1899,
+  "ort": "Baden (Niederösterreich)",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1962,
+  "ort": "Rom",
+  "land": "Italien"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1940,
+   "ort": null,
+   "land": "Italien",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Italienisch",
+   "Englisch"
+  ]
+ },
+ "qid": "Q1245476",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1245476",
+  "wikipedia": "https://de.wikipedia.org/wiki/Percy_Eckstein"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name_id": 622,
+ "slug": "schoenberner-franz",
+ "name": {
+  "vor": "Franz",
+  "nach": "Schoenberner"
+ },
+ "geb": {
+  "jahr": 1892,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1970,
+  "ort": "Teaneck / New Jersey",
+  "land": "USA"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q89272",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q89272",
+  "wikipedia": "https://de.wikipedia.org/wiki/Franz_Schoenberner"
+ }
+}

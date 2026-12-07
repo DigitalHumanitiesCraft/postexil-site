@@ -1,0 +1,33 @@
+{
+ "name_id": 623,
+ "slug": "schwarz-ernst",
+ "name": {
+  "vor": "Ernst",
+  "nach": "Schwarz"
+ },
+ "geb": {
+  "jahr": 1916,
+  "ort": "Wien",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 2003,
+  "ort": "Münichreith-Laimbach",
+  "land": "Österreich"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Chinesisch",
+   "Koreanisch"
+  ]
+ },
+ "qid": "Q1251210",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1251210",
+  "wikipedia": "https://de.wikipedia.org/wiki/Ernst_Schwarz_(Sinologe)"
+ }
+}

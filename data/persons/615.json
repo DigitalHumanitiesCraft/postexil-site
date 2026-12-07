@@ -1,0 +1,41 @@
+{
+ "name_id": 615,
+ "slug": "meiksinait-ina",
+ "name": {
+  "vor": "Ina",
+  "nach": "Meiksinaitė"
+ },
+ "geb": {
+  "jahr": 1921,
+  "ort": "Newel, Kreis Witebsk",
+  "land": "Weißrussische Sozialistische Sowjetrepublik"
+ },
+ "tod": {
+  "jahr": 2007,
+  "ort": "Vilnius",
+  "land": "Litauen"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1945,
+   "ort": "Vilnius",
+   "land": "Litauen",
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Litauisch"
+  ],
+  "a": [
+   "Litauisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q139251706",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q139251706"
+ }
+}

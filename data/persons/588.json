@@ -1,0 +1,31 @@
+{
+ "name_id": 588,
+ "slug": "betzer-eugen",
+ "name": {
+  "vor": "Eugen",
+  "nach": "Betzer"
+ },
+ "geb": {
+  "jahr": 1901,
+  "ort": null,
+  "land": null
+ },
+ "tod": {
+  "jahr": null,
+  "ort": null,
+  "land": "DDR"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q94846851",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q94846851"
+ }
+}

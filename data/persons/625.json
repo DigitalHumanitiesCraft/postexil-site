@@ -1,0 +1,39 @@
+{
+ "name_id": 625,
+ "slug": "stein-ernst-eduard",
+ "name": {
+  "vor": "Ernst Eduard",
+  "nach": "Stein"
+ },
+ "geb": {
+  "jahr": 1901,
+  "ort": "Wien",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1968,
+  "ort": "London",
+  "land": "Großbritannien"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": null,
+   "ort": "London",
+   "land": "Großbritannien",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q94900703",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q94900703"
+ }
+}

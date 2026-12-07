@@ -1,0 +1,73 @@
+{
+ "name_id": 589,
+ "slug": "brecht-bertolt",
+ "name": {
+  "vor": "Bertolt",
+  "nach": "Brecht"
+ },
+ "geb": {
+  "jahr": 1898,
+  "ort": "Augsburg",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1956,
+  "ort": "Berlin (DDR)",
+  "land": "DDR"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1933,
+   "ort": null,
+   "land": "Dänemark",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1940,
+   "ort": null,
+   "land": "Finnland",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1941,
+   "ort": null,
+   "land": "USA",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Schweiz",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1948,
+   "ort": "Ostberlin",
+   "land": null,
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Finnisch",
+   "Englisch",
+   "Estnisch",
+   "Französisch",
+   "Dänisch",
+   "Chinesisch",
+   "Japanisch",
+   "Altgriechisch",
+   "Polnisch",
+   "Russisch"
+  ]
+ },
+ "qid": "Q38757",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q38757",
+  "wikipedia": "https://de.wikipedia.org/wiki/Bertolt_Brecht"
+ }
+}

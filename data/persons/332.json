@@ -7,13 +7,13 @@
  },
  "geb": {
   "jahr": 1890,
-  "ort": null,
-  "land": null
+  "ort": "Hannover",
+  "land": "Deutsches Reich"
  },
  "tod": {
   "jahr": 1974,
-  "ort": null,
-  "land": null
+  "ort": "Helsinki",
+  "land": "Finnland"
  },
  "gold": false,
  "trajectory": [

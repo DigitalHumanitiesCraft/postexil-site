@@ -1,0 +1,42 @@
+{
+ "name_id": 591,
+ "slug": "brod-max",
+ "name": {
+  "vor": "Max",
+  "nach": "Brod"
+ },
+ "geb": {
+  "jahr": 1884,
+  "ort": "Prag",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1968,
+  "ort": "Tel Aviv",
+  "land": "Israel"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1939,
+   "ort": "Tel Aviv",
+   "land": "Palästina",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Tschechisch",
+   "Latein",
+   "Französisch"
+  ]
+ },
+ "qid": "Q28480",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q28480",
+  "wikipedia": "https://de.wikipedia.org/wiki/Max_Brod"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "name_id": 612,
+ "slug": "losa-ilse",
+ "name": {
+  "vor": "Ilse",
+  "nach": "Losa"
+ },
+ "geb": {
+  "jahr": 1913,
+  "ort": "Melle-Buer",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2006,
+  "ort": "Porto",
+  "land": "Portugal"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Portugiesisch"
+  ],
+  "a": [
+   "Portugiesisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q1659168",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1659168",
+  "wikipedia": "https://de.wikipedia.org/wiki/Ilse_Losa"
+ }
+}

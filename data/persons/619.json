@@ -1,0 +1,32 @@
+{
+ "name_id": 619,
+ "slug": "rismondo-piero",
+ "name": {
+  "vor": "Piero",
+  "nach": "Rismondo"
+ },
+ "geb": {
+  "jahr": 1905,
+  "ort": "Triest",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1989,
+  "ort": "Klagenfurt",
+  "land": "Österreich"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Italienisch"
+  ]
+ },
+ "qid": "Q114377",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q114377",
+  "wikipedia": "https://de.wikipedia.org/wiki/Piero_Rismondo"
+ }
+}

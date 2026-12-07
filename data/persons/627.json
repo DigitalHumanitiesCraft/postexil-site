@@ -1,0 +1,32 @@
+{
+ "name_id": 627,
+ "slug": "steinmetz-lazar",
+ "name": {
+  "vor": "Lazar",
+  "nach": "Steinmetz"
+ },
+ "geb": {
+  "jahr": 1920,
+  "ort": "Czernowitz",
+  "land": "Königreich Rumänien"
+ },
+ "tod": {
+  "jahr": 2013,
+  "ort": "Boston",
+  "land": "USA"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Russisch"
+  ]
+ },
+ "qid": "Q60339461",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q60339461",
+  "wikipedia": "https://de.wikipedia.org/wiki/Lazar_Steinmetz"
+ }
+}

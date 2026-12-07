@@ -1,0 +1,55 @@
+{
+ "name_id": 592,
+ "slug": "carlsson-anni",
+ "name": {
+  "vor": "Anni",
+  "nach": "Carlsson"
+ },
+ "geb": {
+  "jahr": 1911,
+  "ort": "Charlottenburg",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2001,
+  "ort": "Berlin",
+  "land": "BRD"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1938,
+   "ort": "Munkfors",
+   "land": "Schweden",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1938,
+   "ort": "Lidingö",
+   "land": "Schweden",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1950,
+   "ort": "Göttingen",
+   "land": "BRD",
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Dänisch",
+   "Schwedisch",
+   "Norwegisch",
+   "Französisch"
+  ]
+ },
+ "qid": "Q42495932",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q42495932",
+  "wikipedia": "https://de.wikipedia.org/wiki/Anni_Carlsson"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "name_id": 605,
+ "slug": "heilig-bruno",
+ "name": {
+  "vor": "Bruno",
+  "nach": "Heilig"
+ },
+ "geb": {
+  "jahr": 1888,
+  "ort": "Hohenau an der March",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1968,
+  "ort": "Berlin",
+  "land": "DDR"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch",
+   "Ungarisch",
+   "Chinesisch"
+  ]
+ },
+ "qid": "Q993327",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q993327",
+  "wikipedia": "https://de.wikipedia.org/wiki/Bruno_Heilig"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "name_id": 626,
+ "slug": "von-den-steinen-helmut",
+ "name": {
+  "vor": "Helmut",
+  "nach": "von den Steinen"
+ },
+ "geb": {
+  "jahr": 1890,
+  "ort": "Marburg",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1956,
+  "ort": "Rhodos",
+  "land": "Griechenland"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": null,
+   "ort": "Athen",
+   "land": "Griechenland",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": "Kairo",
+   "land": "Ägypten",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Palästina",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Kenia",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Uganda",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1944,
+   "ort": "Jerusalem",
+   "land": "Palästina",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1949,
+   "ort": "Kairo",
+   "land": "Ägypten",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Altgriechisch",
+   "Griechisch",
+   "Latein",
+   "Englisch",
+   "Französisch",
+   "Italienisch",
+   "Bulgarisch",
+   "Russisch"
+  ]
+ },
+ "qid": "Q115085",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q115085",
+  "wikipedia": "https://de.wikipedia.org/wiki/Helmut_von_den_Steinen"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name_id": 587,
+ "slug": "barthel-kurt",
+ "name": {
+  "vor": "Kurt",
+  "nach": "Barthel"
+ },
+ "geb": {
+  "jahr": 1914,
+  "ort": "Garnsdorf",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1967,
+  "ort": "Frankfurt am Main",
+  "land": "BRD"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Georgisch",
+   "Polnisch",
+   "Schwedisch",
+   "Vietnamesisch",
+   "Englisch",
+   "Jiddisch",
+   "Tschechisch",
+   "Russisch",
+   "Chinesisch"
+  ]
+ },
+ "qid": "Q1029208",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1029208",
+  "wikipedia": "https://de.wikipedia.org/wiki/Kurt_Barthel"
+ }
+}

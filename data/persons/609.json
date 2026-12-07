@@ -1,0 +1,33 @@
+{
+ "name_id": 609,
+ "slug": "krueger-lore",
+ "name": {
+  "vor": "Lore",
+  "nach": "Krüger"
+ },
+ "geb": {
+  "jahr": 1914,
+  "ort": "Magdeburg",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2009,
+  "ort": "Berlin",
+  "land": "BRD"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch",
+   "Französisch"
+  ]
+ },
+ "qid": "Q1406905",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1406905",
+  "wikipedia": "https://de.wikipedia.org/wiki/Lore_Kr%C3%BCger"
+ }
+}

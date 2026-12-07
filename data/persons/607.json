@@ -1,0 +1,36 @@
+{
+ "name_id": 607,
+ "slug": "jensen-fritz",
+ "name": {
+  "vor": "Fritz",
+  "nach": "Jensen"
+ },
+ "geb": {
+  "jahr": 1905,
+  "ort": "Wien",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1955,
+  "ort": "Singapur",
+  "land": "Singapur"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Chinesisch",
+   "Englisch",
+   "Türkisch",
+   "Vietnamesisch",
+   "Griechisch"
+  ]
+ },
+ "qid": "Q1466850",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1466850",
+  "wikipedia": "https://de.wikipedia.org/wiki/Fritz_Jensen"
+ }
+}

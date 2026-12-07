@@ -1,0 +1,53 @@
+{
+ "name_id": 629,
+ "slug": "wallfisch-heinrich",
+ "name": {
+  "vor": "Heinrich",
+  "nach": "Wallfisch"
+ },
+ "geb": {
+  "jahr": 1894,
+  "ort": "Plauen",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1963,
+  "ort": "Bühl",
+  "land": "BRD"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1939,
+   "ort": "Amsterdam",
+   "land": "Niederlande",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1939,
+   "ort": "Antwerpen",
+   "land": "Belgien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": null,
+   "ort": "Paris",
+   "land": "Frankreich",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1947,
+   "ort": "Bühl",
+   "land": "Deutschland",
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Französisch"
+  ]
+ }
+}

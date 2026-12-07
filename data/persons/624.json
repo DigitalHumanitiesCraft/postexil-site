@@ -1,0 +1,28 @@
+{
+ "name_id": 624,
+ "slug": "sichrovsky-lotte",
+ "name": {
+  "vor": "Lotte",
+  "nach": "Sichrovsky"
+ },
+ "geb": {
+  "jahr": null,
+  "ort": null,
+  "land": null
+ },
+ "tod": {
+  "jahr": null,
+  "ort": null,
+  "land": null
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Chinesisch",
+   "Englisch"
+  ]
+ }
+}

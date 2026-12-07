@@ -1,0 +1,34 @@
+{
+ "name_id": 610,
+ "slug": "kunz-ludwig",
+ "name": {
+  "vor": "Ludwig",
+  "nach": "Kunz"
+ },
+ "geb": {
+  "jahr": 1900,
+  "ort": "Görlitz",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1976,
+  "ort": "Amsterdam",
+  "land": "Niederlande"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Niederländisch"
+  ],
+  "a": [
+   "Niederländisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q23902483",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q23902483",
+  "wikipedia": "https://de.wikipedia.org/wiki/Ludwig_Kunz"
+ }
+}

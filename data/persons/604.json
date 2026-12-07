@@ -1,0 +1,35 @@
+{
+ "name_id": 604,
+ "slug": "harthern-ernst",
+ "name": {
+  "vor": "Ernst",
+  "nach": "Harthern"
+ },
+ "geb": {
+  "jahr": 1884,
+  "ort": "Stade",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1969,
+  "ort": "Sigtuna",
+  "land": "Schweden"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Dänisch",
+   "Schwedisch",
+   "Norwegisch",
+   "Isländisch"
+  ]
+ },
+ "qid": "Q18222185",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q18222185",
+  "wikipedia": "https://de.wikipedia.org/wiki/Ernst_Harthern"
+ }
+}

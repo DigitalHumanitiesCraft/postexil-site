@@ -1,0 +1,31 @@
+{
+ "name_id": 596,
+ "slug": "ege-friedrich",
+ "name": {
+  "vor": "Friedrich",
+  "nach": "Ege"
+ },
+ "geb": {
+  "jahr": 1899,
+  "ort": "Zuffenhausen",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1972,
+  "ort": "Helsinki",
+  "land": "Finnland"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Finnisch"
+  ]
+ },
+ "qid": "Q94839756",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q94839756"
+ }
+}

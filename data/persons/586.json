@@ -1,0 +1,47 @@
+{
+ "name_id": 586,
+ "slug": "bamberg-maria",
+ "name": {
+  "vor": "Maria",
+  "nach": "Bamberg"
+ },
+ "geb": {
+  "jahr": 1915,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2016,
+  "ort": "Berlin",
+  "land": "BRD"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1935,
+   "ort": null,
+   "land": "Argentinien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1963,
+   "ort": "Berlin",
+   "land": null,
+   "rolle": "Remigration"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Spanisch"
+  ],
+  "a": [
+   "Spanisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q113809845",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q113809845"
+ }
+}

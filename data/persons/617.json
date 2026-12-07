@@ -1,0 +1,34 @@
+{
+ "name_id": 617,
+ "slug": "pollak-felix",
+ "name": {
+  "vor": "Felix",
+  "nach": "Pollak"
+ },
+ "geb": {
+  "jahr": 1909,
+  "ort": "Wien",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1987,
+  "ort": "Madison, Wis.",
+  "land": "USA"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Englisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q5442301",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q5442301",
+  "wikipedia": "https://de.wikipedia.org/wiki/Felix_Pollak_(Schriftsteller)"
+ }
+}

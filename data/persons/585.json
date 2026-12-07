@@ -1,0 +1,34 @@
+{
+ "name_id": 585,
+ "slug": "alexan-friedrich",
+ "name": {
+  "vor": "Friedrich",
+  "nach": "Alexan"
+ },
+ "geb": {
+  "jahr": 1901,
+  "ort": "Mannheim",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 1994,
+  "ort": "Dornum",
+  "land": "BRD"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch",
+   "Englisch"
+  ],
+  "a": [
+   "Englisch",
+   "Deutsch"
+  ]
+ },
+ "qid": "Q1504274",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1504274",
+  "wikipedia": "https://de.wikipedia.org/wiki/Georg_Friedrich_Alexan"
+ }
+}

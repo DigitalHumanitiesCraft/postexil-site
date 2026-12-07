@@ -1,0 +1,32 @@
+{
+ "name_id": 633,
+ "slug": "zhao-kaethe",
+ "name": {
+  "vor": "Käthe",
+  "nach": "Zhao"
+ },
+ "geb": {
+  "jahr": 1906,
+  "ort": "Berlin",
+  "land": "Deutsches Reich"
+ },
+ "tod": {
+  "jahr": 2005,
+  "ort": "Peking",
+  "land": "China"
+ },
+ "gold": false,
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Chinesisch"
+  ]
+ },
+ "qid": "Q1738639",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q1738639",
+  "wikipedia": "https://de.wikipedia.org/wiki/K%C3%A4the_Zhao"
+ }
+}

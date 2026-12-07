@@ -1,0 +1,46 @@
+{
+ "name_id": 590,
+ "slug": "brinitzer-carl",
+ "name": {
+  "vor": "Carl",
+  "nach": "Brinitzer"
+ },
+ "geb": {
+  "jahr": 1907,
+  "ort": "Riga",
+  "land": "Russisches Kaiserreich"
+ },
+ "tod": {
+  "jahr": 1974,
+  "ort": "Kingston Lewes (Sussex)",
+  "land": "Großbritannien"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": 1933,
+   "ort": "Rom",
+   "land": "Italien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1936,
+   "ort": "London",
+   "land": "Großbritannien",
+   "rolle": "Exil"
+  }
+ ],
+ "sprachen": {
+  "z": [
+   "Deutsch"
+  ],
+  "a": [
+   "Englisch"
+  ]
+ },
+ "qid": "Q21521335",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q21521335",
+  "wikipedia": "https://de.wikipedia.org/wiki/Carl_Brinitzer"
+ }
+}
