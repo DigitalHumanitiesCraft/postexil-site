@@ -15,5 +15,10 @@
   "ort": null,
   "land": null
  },
- "gold": false
+ "gold": false,
+ "qid": "Q91371",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q91371",
+  "wikipedia": "https://de.wikipedia.org/wiki/Erwin_Heinz_Ackerknecht"
+ }
 }

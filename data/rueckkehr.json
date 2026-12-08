@@ -1,0 +1,1366 @@
+{
+ "stand": "2026-12-08",
+ "personen": 622,
+ "mit_exil": 406,
+ "mit_rueck": 96,
+ "rueck_mit_exil": 95,
+ "rueck_ohne_exil": 1,
+ "mit_ort": 77,
+ "laender": [
+  {
+   "land": "USA",
+   "personen": 94,
+   "mit": 14,
+   "ohne": 80,
+   "rueck": [
+    {
+     "name_id": 73,
+     "nach": "Anders",
+     "vor": "Günther",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1950,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 358,
+     "nach": "Benatzky",
+     "vor": "Ralph",
+     "ort": "Thun",
+     "land": "Schweiz",
+     "jahr": 1946,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 204,
+     "nach": "Freundlich",
+     "vor": "Elisabeth",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1950,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 287,
+     "nach": "Goll",
+     "vor": "Yvan",
+     "ort": null,
+     "land": "Frankreich",
+     "jahr": 1947,
+     "gruppe": "anderes"
+    },
+    {
+     "name_id": 600,
+     "nach": "Guetermann",
+     "vor": "Erika",
+     "ort": "Hamburg",
+     "land": null,
+     "jahr": 1948,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 85,
+     "nach": "Gürster",
+     "vor": "Eugen",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1952,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 314,
+     "nach": "Hauser",
+     "vor": "Heinrich",
+     "ort": "Hamburg",
+     "land": "Deutschland",
+     "jahr": 1948,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 117,
+     "nach": "Liepman",
+     "vor": "Heinz",
+     "ort": null,
+     "land": "Deutschland",
+     "jahr": 1947,
+     "gruppe": "Deutschland ohne Zone"
+    },
+    {
+     "name_id": 100,
+     "nach": "Meckauer",
+     "vor": "Walter",
+     "ort": "München",
+     "land": "BRD",
+     "jahr": 1952,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 136,
+     "nach": "Polgar",
+     "vor": "Alfred",
+     "ort": null,
+     "land": "Schweiz",
+     "jahr": 1949,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 342,
+     "nach": "Tabori",
+     "vor": "George",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1971,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 66,
+     "nach": "Torberg",
+     "vor": "Friedrich",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1951,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 634,
+     "nach": "Zawisch-Ossenitz",
+     "vor": "Carla",
+     "ort": null,
+     "land": "Österreich",
+     "jahr": 1946,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 23,
+     "nach": "Zuckerkandl",
+     "vor": "Marianne",
+     "ort": "Ascona",
+     "land": "Schweiz",
+     "jahr": 1964,
+     "gruppe": "Schweiz"
+    }
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "personen": 63,
+   "mit": 14,
+   "ohne": 49,
+   "rueck": [
+    {
+     "name_id": 357,
+     "nach": "Behrend",
+     "vor": "Hanna",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1946,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 223,
+     "nach": "Borneman",
+     "vor": "Ernest",
+     "ort": "Frankfurt/M.",
+     "land": "BRD",
+     "jahr": 1960,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 176,
+     "nach": "Burschell",
+     "vor": "Friedrich",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1954,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 290,
+     "nach": "Darmstaedter",
+     "vor": "Friedrich",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1951,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 232,
+     "nach": "Feiner",
+     "vor": "Ruth",
+     "ort": "Olten",
+     "land": "Schweiz",
+     "jahr": null,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 225,
+     "nach": "Flesch-Brunningen",
+     "vor": "Hans",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1958,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 224,
+     "nach": "Geisel",
+     "vor": "Eva",
+     "ort": "Frankfurt/M.",
+     "land": "BRD",
+     "jahr": 1960,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 228,
+     "nach": "Herlitschka",
+     "vor": "Herberth Egon",
+     "ort": "Tessin",
+     "land": "Schweiz",
+     "jahr": null,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 288,
+     "nach": "Mendelssohn",
+     "vor": "Peter de",
+     "ort": "Düsseldorf",
+     "land": "Britische Besatzungszone",
+     "jahr": 1945,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 193,
+     "nach": "Pont",
+     "vor": "Peter",
+     "ort": "Prag",
+     "land": "Tschechoslowakei",
+     "jahr": 1946,
+     "gruppe": "anderes"
+    },
+    {
+     "name_id": 323,
+     "nach": "Rosenstrauch-Königsberg",
+     "vor": "Edith",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1946,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 65,
+     "nach": "Spiel",
+     "vor": "Hilde",
+     "ort": null,
+     "land": "Österreich",
+     "jahr": 1963,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 40,
+     "nach": "Viertel",
+     "vor": "Berthold",
+     "ort": "Zürich",
+     "land": "Schweiz",
+     "jahr": null,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 32,
+     "nach": "Wirlandner",
+     "vor": "Stefan",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "personen": 62,
+   "mit": 5,
+   "ohne": 57,
+   "rueck": [
+    {
+     "name_id": 589,
+     "nach": "Brecht",
+     "vor": "Bertolt",
+     "ort": "Ostberlin",
+     "land": null,
+     "jahr": 1948,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 113,
+     "nach": "König",
+     "vor": "René",
+     "ort": "Köln",
+     "land": "BRD",
+     "jahr": 1953,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 308,
+     "nach": "Rahner",
+     "vor": "Hugo",
+     "ort": "Innsbruck",
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 369,
+     "nach": "Tschesno-Hell",
+     "vor": "Michael",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1945,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 53,
+     "nach": "Weigel",
+     "vor": "Hans",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "personen": 24,
+   "mit": 3,
+   "ohne": 21,
+   "rueck": [
+    {
+     "name_id": 629,
+     "nach": "Wallfisch",
+     "vor": "Heinrich",
+     "ort": "Bühl",
+     "land": "Deutschland",
+     "jahr": 1947,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 172,
+     "nach": "Wilhelm",
+     "vor": "Jean-Pierre",
+     "ort": "Düsseldorf",
+     "land": "BRD",
+     "jahr": null,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 10,
+     "nach": "Zwillinger",
+     "vor": "Frank Gerhard",
+     "ort": "Paris",
+     "land": "Frankreich",
+     "jahr": 1946,
+     "gruppe": "anderes"
+    }
+   ]
+  },
+  {
+   "land": "Sowjetunion",
+   "personen": 24,
+   "mit": 15,
+   "ohne": 9,
+   "rueck": [
+    {
+     "name_id": 173,
+     "nach": "Becher",
+     "vor": "Lilly Irene",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1945,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 230,
+     "nach": "Beer-Jergitsch",
+     "vor": "Lilly",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1947,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 394,
+     "nach": "Bobek",
+     "vor": "Gertrud",
+     "ort": "Bautzen",
+     "land": "SBZ",
+     "jahr": 1945,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 366,
+     "nach": "Braun",
+     "vor": "Otto",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1954,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 220,
+     "nach": "Brichmann",
+     "vor": "Mini",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1948,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 196,
+     "nach": "Fischer",
+     "vor": "Walter",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 368,
+     "nach": "Garai",
+     "vor": "Dorothea",
+     "ort": "Dresden",
+     "land": "DDR",
+     "jahr": 1956,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 175,
+     "nach": "Halpern-Gabor",
+     "vor": "Olga",
+     "ort": "Budapest",
+     "land": "Ungarn",
+     "jahr": 1945,
+     "gruppe": "anderes"
+    },
+    {
+     "name_id": 210,
+     "nach": "Kurella",
+     "vor": "Alfred",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1954,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 283,
+     "nach": "Stammberger",
+     "vor": "Gabriele",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1954,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 1,
+     "nach": "Walden",
+     "vor": "Ellen",
+     "ort": "Berlin",
+     "land": "Deutsches Reich",
+     "jahr": 1941,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 263,
+     "nach": "Weiss",
+     "vor": "Erika",
+     "ort": "Schwerin",
+     "land": "SBZ",
+     "jahr": 1945,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 71,
+     "nach": "Wentscher",
+     "vor": "Dora",
+     "ort": "Weimar",
+     "land": "SBZ",
+     "jahr": 1946,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 21,
+     "nach": "Zehetner",
+     "vor": "Alois",
+     "ort": "Steyr",
+     "land": "Österreich",
+     "jahr": 1946,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 234,
+     "nach": "Zinner",
+     "vor": "Hedda",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1945,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    }
+   ]
+  },
+  {
+   "land": "Argentinien",
+   "personen": 22,
+   "mit": 2,
+   "ohne": 20,
+   "rueck": [
+    {
+     "name_id": 586,
+     "nach": "Bamberg",
+     "vor": "Maria",
+     "ort": "Berlin",
+     "land": null,
+     "jahr": 1963,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 306,
+     "nach": "Winter",
+     "vor": "Berthold",
+     "ort": "Berlin",
+     "land": "BRD",
+     "jahr": 1964,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    }
+   ]
+  },
+  {
+   "land": "Schweden",
+   "personen": 15,
+   "mit": 5,
+   "ohne": 10,
+   "rueck": [
+    {
+     "name_id": 82,
+     "nach": "Baudisch",
+     "vor": "Paul",
+     "ort": "München",
+     "land": "BRD",
+     "jahr": 1957,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 592,
+     "nach": "Carlsson",
+     "vor": "Anni",
+     "ort": "Göttingen",
+     "land": "BRD",
+     "jahr": 1950,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 391,
+     "nach": "Dauber",
+     "vor": "Doris",
+     "ort": "Leipzig",
+     "land": "SBZ",
+     "jahr": 1947,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    },
+    {
+     "name_id": 179,
+     "nach": "Lansburgh",
+     "vor": "Werner Neander",
+     "ort": "Hamburg",
+     "land": "BRD",
+     "jahr": 1977,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 166,
+     "nach": "Steinitz",
+     "vor": "Wolfgang",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1946,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    }
+   ]
+  },
+  {
+   "land": "Palästina",
+   "personen": 11,
+   "mit": 1,
+   "ohne": 10,
+   "rueck": [
+    {
+     "name_id": 37,
+     "nach": "Weiser",
+     "vor": "Eric",
+     "ort": "Paris",
+     "land": "Frankreich",
+     "jahr": 1951,
+     "gruppe": "anderes"
+    }
+   ]
+  },
+  {
+   "land": "Mexiko",
+   "personen": 10,
+   "mit": 7,
+   "ohne": 3,
+   "rueck": [
+    {
+     "name_id": 192,
+     "nach": "Janka",
+     "vor": "Charlotte",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1947,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 191,
+     "nach": "Janka",
+     "vor": "Walter",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1947,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 307,
+     "nach": "Katz",
+     "vor": "Otto",
+     "ort": "Prag",
+     "land": "Tschechoslowakei",
+     "jahr": 1946,
+     "gruppe": "anderes"
+    },
+    {
+     "name_id": 262,
+     "nach": "Ramm-Pfemfert",
+     "vor": "Alexandra",
+     "ort": "Westberlin",
+     "land": "BRD",
+     "jahr": 1955,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 264,
+     "nach": "Selke",
+     "vor": "Rudolf",
+     "ort": null,
+     "land": null,
+     "jahr": 1951,
+     "gruppe": "ohne Land und Ort"
+    },
+    {
+     "name_id": 277,
+     "nach": "Stern",
+     "vor": "Kurt",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1946,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 235,
+     "nach": "Zuckermann",
+     "vor": "Leo",
+     "ort": null,
+     "land": "SBZ",
+     "jahr": 1947,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    }
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "personen": 9,
+   "mit": 2,
+   "ohne": 7,
+   "rueck": [
+    {
+     "name_id": 317,
+     "nach": "Plessner",
+     "vor": "Helmuth",
+     "ort": "Göttingen",
+     "land": "BRD",
+     "jahr": 1951,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 38,
+     "nach": "Weil",
+     "vor": "Grete",
+     "ort": "Darmstadt",
+     "land": "BRD",
+     "jahr": 1947,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Brasilien",
+   "personen": 7,
+   "mit": 4,
+   "ohne": 3,
+   "rueck": [
+    {
+     "name_id": 180,
+     "nach": "Bach",
+     "vor": "Susanne",
+     "ort": "München",
+     "land": "BRD",
+     "jahr": 1983,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 178,
+     "nach": "Flusser",
+     "vor": "Vilém",
+     "ort": "Meran",
+     "land": "Italien",
+     "jahr": 1972,
+     "gruppe": "anderes"
+    },
+    {
+     "name_id": 97,
+     "nach": "Görgen",
+     "vor": "Hermann Mathias",
+     "ort": null,
+     "land": "Französische Besatzungszone",
+     "jahr": 1954,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    },
+    {
+     "name_id": 355,
+     "nach": "Métall",
+     "vor": "Rudolf Aladár",
+     "ort": "Genf",
+     "land": "Schweiz",
+     "jahr": 1945,
+     "gruppe": "Schweiz"
+    }
+   ]
+  },
+  {
+   "land": "Österreich",
+   "personen": 6,
+   "mit": 4,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 80,
+     "nach": "Aschner",
+     "vor": "Peter",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 170,
+     "nach": "Grautoff",
+     "vor": "Erna",
+     "ort": "Berlin",
+     "land": "BRD",
+     "jahr": 1937,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    },
+    {
+     "name_id": 44,
+     "nach": "Schönwiese",
+     "vor": "Ernst",
+     "ort": null,
+     "land": "Österreich",
+     "jahr": 1945,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 35,
+     "nach": "Wille",
+     "vor": "Hanns Julius",
+     "ort": null,
+     "land": "Deutsches Reich",
+     "jahr": 1938,
+     "gruppe": "Deutschland ohne Zone"
+    }
+   ]
+  },
+  {
+   "land": "Israel",
+   "personen": 5,
+   "mit": 0,
+   "ohne": 5,
+   "rueck": []
+  },
+  {
+   "land": "Spanien",
+   "personen": 5,
+   "mit": 2,
+   "ohne": 3,
+   "rueck": [
+    {
+     "name_id": 363,
+     "nach": "Deman",
+     "vor": "Grete",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": null,
+     "gruppe": "Österreich"
+    },
+    {
+     "name_id": 260,
+     "nach": "Lifczis",
+     "vor": "Anna",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": 1973,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Dänemark",
+   "personen": 4,
+   "mit": 1,
+   "ohne": 3,
+   "rueck": [
+    {
+     "name_id": 93,
+     "nach": "Jahnn",
+     "vor": "Hans Henny",
+     "ort": "Hamburg",
+     "land": "BRD",
+     "jahr": 1950,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Polen",
+   "personen": 4,
+   "mit": 2,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 86,
+     "nach": "Adler",
+     "vor": "Hermann",
+     "ort": "Basel",
+     "land": "Schweiz",
+     "jahr": 1945,
+     "gruppe": "Schweiz"
+    },
+    {
+     "name_id": 392,
+     "nach": "Begov",
+     "vor": "Lucie",
+     "ort": null,
+     "land": "Österreich",
+     "jahr": null,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Italien",
+   "personen": 3,
+   "mit": 1,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 22,
+     "nach": "Zahorsky",
+     "vor": "Anton Maria",
+     "ort": "Innsbruck",
+     "land": "Österreich",
+     "jahr": 1956,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Kanada",
+   "personen": 3,
+   "mit": 1,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 109,
+     "nach": "Stoessl",
+     "vor": "Franz",
+     "ort": "Graz",
+     "land": "Österreich",
+     "jahr": 1952,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Türkei",
+   "personen": 3,
+   "mit": 1,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 164,
+     "nach": "Bischoff",
+     "vor": "Cornelius",
+     "ort": "Hamburg",
+     "land": "BRD",
+     "jahr": 1949,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Uruguay",
+   "personen": 3,
+   "mit": 1,
+   "ohne": 2,
+   "rueck": [
+    {
+     "name_id": 304,
+     "nach": "Freund",
+     "vor": "Hellmut",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1960,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Deutsches Reich",
+   "personen": 2,
+   "mit": 1,
+   "ohne": 1,
+   "rueck": [
+    {
+     "name_id": 267,
+     "nach": "Ackermann",
+     "vor": "Werner",
+     "ort": "Weinheim",
+     "land": "Amerikanische Besatzungszone",
+     "jahr": 1946,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Finnland",
+   "personen": 2,
+   "mit": 0,
+   "ohne": 2,
+   "rueck": []
+  },
+  {
+   "land": "Island",
+   "personen": 2,
+   "mit": 1,
+   "ohne": 1,
+   "rueck": [
+    {
+     "name_id": 601,
+     "nach": "Göhlsdorf",
+     "vor": "Elisabeth",
+     "ort": "Berlin",
+     "land": "DDR",
+     "jahr": 1950,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    }
+   ]
+  },
+  {
+   "land": "Neuseeland",
+   "personen": 2,
+   "mit": 0,
+   "ohne": 2,
+   "rueck": []
+  },
+  {
+   "land": "Volksrepublik China",
+   "personen": 2,
+   "mit": 1,
+   "ohne": 1,
+   "rueck": [
+    {
+     "name_id": 55,
+     "nach": "Weiskopf",
+     "vor": "Grete",
+     "ort": "Berlin (Ost)",
+     "land": "DDR",
+     "jahr": 1953,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    }
+   ]
+  },
+  {
+   "land": "(Land fehlt)",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 78,
+     "nach": "Ausländer",
+     "vor": "Rose",
+     "ort": "Wien",
+     "land": "Österreich",
+     "jahr": null,
+     "gruppe": "Österreich"
+    }
+   ]
+  },
+  {
+   "land": "Australien",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "BRD",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 17,
+     "nach": "Zorn",
+     "vor": "Fritz",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1953,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Belgien",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Chile",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Dominikanische Republik",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 171,
+     "nach": "Domin",
+     "vor": "Hilde",
+     "ort": null,
+     "land": "BRD",
+     "jahr": 1954,
+     "gruppe": "Westzonen/BRD und Berlin-West"
+    }
+   ]
+  },
+  {
+   "land": "Ecuador",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Iran",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Irland",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Kolumbien",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 187,
+     "nach": "Arendt",
+     "vor": "Erich",
+     "ort": null,
+     "land": "DDR",
+     "jahr": 1950,
+     "gruppe": "SBZ/DDR und Berlin-Ost"
+    }
+   ]
+  },
+  {
+   "land": "Kuba",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Liechtenstein",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 91,
+     "nach": "Helwig",
+     "vor": "Werner",
+     "ort": "Genf",
+     "land": "Schweiz",
+     "jahr": 1950,
+     "gruppe": "Schweiz"
+    }
+   ]
+  },
+  {
+   "land": "Litauen",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Portugal",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 7,
+     "nach": "Thelen",
+     "vor": "Albert Vigoleis",
+     "ort": "Amsterdam",
+     "land": "Niederlande",
+     "jahr": 1947,
+     "gruppe": "anderes"
+    }
+   ]
+  },
+  {
+   "land": "RK Ostland (RKO)",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Trinidad und Tobago",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Tschechoslowakei",
+   "personen": 1,
+   "mit": 1,
+   "ohne": 0,
+   "rueck": [
+    {
+     "name_id": 371,
+     "nach": "Borchardt",
+     "vor": "Elisabeth",
+     "ort": "Berlin",
+     "land": "SBZ",
+     "jahr": 1945,
+     "gruppe": "Berlin, Ortsname ohne Sektor"
+    }
+   ]
+  },
+  {
+   "land": "Venezuela",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  },
+  {
+   "land": "Ägypten",
+   "personen": 1,
+   "mit": 0,
+   "ohne": 1,
+   "rueck": []
+  }
+ ],
+ "ohne_exil": [
+  {
+   "name_id": 615,
+   "nach": "Meiksinaitė",
+   "vor": "Ina",
+   "ort": "Vilnius",
+   "land": "Litauen",
+   "jahr": 1945,
+   "gruppe": "anderes"
+  }
+ ],
+ "ziel_land": [
+  {
+   "land": "BRD",
+   "n": 23
+  },
+  {
+   "land": "Österreich",
+   "n": 21
+  },
+  {
+   "land": "SBZ",
+   "n": 13
+  },
+  {
+   "land": "DDR",
+   "n": 9
+  },
+  {
+   "land": "Schweiz",
+   "n": 9
+  },
+  {
+   "land": "(kein Land)",
+   "n": 4
+  },
+  {
+   "land": "Deutschland",
+   "n": 3
+  },
+  {
+   "land": "Frankreich",
+   "n": 3
+  },
+  {
+   "land": "Deutsches Reich",
+   "n": 2
+  },
+  {
+   "land": "Tschechoslowakei",
+   "n": 2
+  },
+  {
+   "land": "Amerikanische Besatzungszone",
+   "n": 1
+  },
+  {
+   "land": "Britische Besatzungszone",
+   "n": 1
+  },
+  {
+   "land": "Französische Besatzungszone",
+   "n": 1
+  },
+  {
+   "land": "Italien",
+   "n": 1
+  },
+  {
+   "land": "Litauen",
+   "n": 1
+  },
+  {
+   "land": "Niederlande",
+   "n": 1
+  },
+  {
+   "land": "Ungarn",
+   "n": 1
+  }
+ ],
+ "ziel_gruppen": [
+  {
+   "gruppe": "SBZ/DDR und Berlin-Ost",
+   "n": 9
+  },
+  {
+   "gruppe": "Westzonen/BRD und Berlin-West",
+   "n": 27
+  },
+  {
+   "gruppe": "Berlin, Ortsname ohne Sektor",
+   "n": 18
+  },
+  {
+   "gruppe": "Deutschland ohne Zone",
+   "n": 2
+  },
+  {
+   "gruppe": "Österreich",
+   "n": 21
+  },
+  {
+   "gruppe": "Schweiz",
+   "n": 9
+  },
+  {
+   "gruppe": "anderes",
+   "n": 9
+  },
+  {
+   "gruppe": "ohne Land und Ort",
+   "n": 1
+  }
+ ],
+ "berlin_land": [
+  {
+   "land": "SBZ",
+   "n": 8
+  },
+  {
+   "land": "DDR",
+   "n": 6
+  },
+  {
+   "land": "BRD",
+   "n": 2
+  },
+  {
+   "land": "(kein Land)",
+   "n": 1
+  },
+  {
+   "land": "Deutsches Reich",
+   "n": 1
+  }
+ ],
+ "jahresklassen": [
+  {
+   "klasse": "bis 1944",
+   "n": 3
+  },
+  {
+   "klasse": "1945–1949",
+   "n": 45
+  },
+  {
+   "klasse": "1950–1955",
+   "n": 25
+  },
+  {
+   "klasse": "1956–1960",
+   "n": 7
+  },
+  {
+   "klasse": "nach 1960",
+   "n": 9
+  },
+  {
+   "klasse": "ohne Jahr",
+   "n": 7
+  }
+ ]
+}

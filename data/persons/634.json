@@ -1,0 +1,50 @@
+{
+ "name_id": 634,
+ "slug": "zawisch-ossenitz-carla",
+ "name": {
+  "vor": "Carla",
+  "nach": "Zawisch-Ossenitz"
+ },
+ "geb": {
+  "jahr": 1888,
+  "ort": "Znaim",
+  "land": "Österreich-Ungarn"
+ },
+ "tod": {
+  "jahr": 1961,
+  "ort": "Graz",
+  "land": "Österreich"
+ },
+ "gold": false,
+ "trajectory": [
+  {
+   "jahr": null,
+   "ort": null,
+   "land": "Frankreich",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1941,
+   "ort": null,
+   "land": "Großbritannien",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1943,
+   "ort": null,
+   "land": "USA",
+   "rolle": "Exil"
+  },
+  {
+   "jahr": 1946,
+   "ort": null,
+   "land": "Österreich",
+   "rolle": "Remigration"
+  }
+ ],
+ "qid": "Q94737808",
+ "external_links": {
+  "wikidata": "https://www.wikidata.org/wiki/Q94737808",
+  "wikipedia": "https://de.wikipedia.org/wiki/Carla_Zawisch-Ossenitz"
+ }
+}
